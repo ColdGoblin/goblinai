@@ -1,159 +1,131 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html lang="en" dir="ltr" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Tools — Idan Shavit | GoblinAI</title>
-  <meta name="description" content="Practical AI tools to try: The Scam Spotter, Coloring Page Creator, Prompt Assistant, and a smart app for Hebrew L2 teachers." />
-  <meta property="og:title" content="AI Tools — Idan Shavit | GoblinAI" />
-  <meta property="og:description" content="Practical AI tools to try: The Scam Spotter, Coloring Page Creator, Prompt Assistant, and a smart app for Hebrew L2 teachers." />
-  <meta property="og:image" content="https://coldgoblin.github.io/goblinai/assets/photos/29-hero-tools.jpg" />
-  <meta property="og:type" content="website" />
-  <link rel="icon" type="image/png" href="../assets/photos/10-goblin-productions-logo.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080a13">
+<title>AI tools | GoblinAI · Idan Shavit</title>
+<meta name="description" content="Public tools built by Idan Shavit: a scam detector, a colouring page creator and a prompt assistant. Moreh Derech, an app for teachers of Hebrew as a second language, is in development.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://coldgoblin.github.io/goblinai/en/tools.html">
+<link rel="canonical" href="https://coldgoblin.github.io/goblinai/en/tools.html">
+<meta property="og:title" content="AI tools | GoblinAI · Idan Shavit">
+<meta property="og:description" content="Public tools built by Idan Shavit: a scam detector, a colouring page creator and a prompt assistant. Moreh Derech, an app for teachers of Hebrew as a second language, is in development.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="he_IL">
+<meta property="og:image" content="https://coldgoblin.github.io/goblinai/assets/img/29-hero-tools.jpg">
+<meta property="og:site_name" content="GoblinAI">
+<link rel="alternate" hreflang="he" href="https://coldgoblin.github.io/goblinai/tools.html">
+<link rel="icon" href="../assets/img/goblin-logo-640.jpg">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
 </head>
-<body style="--page-bg:url('../assets/photos/29-hero-tools.jpg');">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="index.html"><span class="mark"><img src="../assets/photos/10-goblin-productions-logo.jpg" alt="GoblinAI"></span> GoblinAI</a>
-      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
-      <ul class="tabs">
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="../assets/img/goblin-logo-640.jpg" alt="GoblinAI emblem: a wizard figure with a laptop inside a ring of gears and runes" width="240" height="240"></span>
+      <span class="brand-text">GoblinAI<small>Idan Shavit · AI in education</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
-        <li><a href="case-studies.html">Case Studies</a></li>
-        <li><a href="tools.html" class="active">AI Tools</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="tools.html" aria-current="page">AI tools</a></li>
         <li><a href="articles.html">Articles</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <div class="nav-side">
-        <a class="lang-switch" href="../tools.html">עברית</a>
+    </nav>
+    <a class="lang-switch" href="../tools.html" lang="he" hreflang="he" aria-label="עברית: מעבר לאתר בעברית">עברית</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="burger" aria-hidden="true"></span><span class="nav-toggle-text">Menu</span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="hero hero--page" aria-labelledby="page-title">
+  <img class="hero-bg" src="../assets/img/29-hero-tools.jpg" alt="" width="1600" height="900" fetchpriority="high">
+  <div class="hero-ring-wrap" aria-hidden="true"><svg class="rune-ring" viewBox="0 0 520 520" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="260.0" cy="260.0" r="244" opacity=".55"/><circle cx="260.0" cy="260.0" r="214" stroke-dasharray="2 9" opacity=".8"/><circle cx="260.0" cy="260.0" r="196" opacity=".35"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(0.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(5.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(10.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(15.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(20.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(25.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(30.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(35.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(40.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(45.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(50.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(55.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(60.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(65.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(70.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(75.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(80.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(85.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(90.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(95.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(100.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(105.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(110.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(115.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(120.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(125.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(130.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(135.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(140.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(145.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(150.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(155.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(160.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(165.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(170.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(175.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(180.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(185.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(190.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(195.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(200.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(205.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(210.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(215.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(220.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(225.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(230.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(235.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(240.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(245.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(250.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(255.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(260.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(265.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(270.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(275.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(280.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(285.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(290.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(295.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(300.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(305.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(310.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(315.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(320.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(325.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(330.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(335.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(340.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="60.0" transform="rotate(345.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(350.0 260.0 260.0)"/><line x1="260.0" y1="52.0" x2="260.0" y2="56.0" transform="rotate(355.0 260.0 260.0)"/><g class="glyphs"><path d="M0 0V16M0 4L8 0M0 9L8 5" transform="rotate(0.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M0 0L8 4L0 8L8 16" transform="rotate(15.0 260.0 260.0) translate(256.0 22.0)"/><path d="M3 0V16M3 4L8 8L3 12" transform="rotate(30.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 16L4 0L8 16M2 9H6" transform="rotate(45.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0L8 16M8 0L0 16" transform="rotate(60.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0V16M0 5L8 11M8 5L0 11" transform="rotate(75.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 16V0L4 6L8 0V16" transform="rotate(90.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0L8 8L0 16" transform="rotate(105.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0V16M4 5L8 0M4 5L0 0" transform="rotate(120.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M8 0V16M0 8H8" transform="rotate(135.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0L8 8L4 16L0 8Z" transform="rotate(150.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M0 16H8" transform="rotate(165.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M0 4L8 0M0 9L8 5" transform="rotate(180.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M0 0L8 4L0 8L8 16" transform="rotate(195.0 260.0 260.0) translate(256.0 22.0)"/><path d="M3 0V16M3 4L8 8L3 12" transform="rotate(210.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 16L4 0L8 16M2 9H6" transform="rotate(225.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0L8 16M8 0L0 16" transform="rotate(240.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0V16M0 5L8 11M8 5L0 11" transform="rotate(255.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 16V0L4 6L8 0V16" transform="rotate(270.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0L8 8L0 16" transform="rotate(285.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0V16M4 5L8 0M4 5L0 0" transform="rotate(300.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M8 0V16M0 8H8" transform="rotate(315.0 260.0 260.0) translate(256.0 22.0)"/><path d="M4 0L8 8L4 16L0 8Z" transform="rotate(330.0 260.0 260.0) translate(256.0 22.0)"/><path d="M0 0V16M0 16H8" transform="rotate(345.0 260.0 260.0) translate(256.0 22.0)"/></g></g></svg></div>
+  <div class="wrap hero-inner">
+    <div class="hero-panel">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>AI tools</p>
+      <h1 id="page-title">Tools I have built</h1>
+      <p class="lede">Small public tools.</p>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="tools-title">
+  <div class="wrap">
+    <h2 id="tools-title" class="sr-only">The tools</h2>
+    <div class="grid grid-2">
+      <article class="glass card hud">
+        <div class="card-media"><img src="../assets/img/scam-spotter.jpg" alt="Screenshot of the scam detector: an illustrated figure under a STOP SCAMS sign" width="640" height="960" loading="lazy"><span class="art-badge"><img src="../assets/img/scam-spotter-art.webp" alt="Another illustration of the scam detector" width="480" height="720" loading="lazy" decoding="async"></span></div>
+        
+        <h3>Scam detector</h3>
+        <p>A public tool for detecting scams.</p>
+        <div class="card-foot"><a class="btn btn-ghost" href="https://chatgpt.com/g/g-68dd68fbf5b48191bb3161cffe6d9348-the-scam-spotter" target="_blank" rel="noopener">Try it <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="glass card hud">
+        <div class="card-media"><img src="../assets/img/coloring-page-creator.jpg" alt="Sample colouring page from the tool: a small astronaut leaping among stars" width="640" height="935" loading="lazy"><span class="art-badge"><img src="../assets/img/colouring-tool.webp" alt="Another colouring page from the tool" width="480" height="702" loading="lazy" decoding="async"></span></div>
+        
+        <h3>Colouring page creator</h3>
+        <p>A public tool for making colouring pages.</p>
+        <div class="card-foot"><a class="btn btn-ghost" href="https://websim.com/@Kirgas/coloring-book-creator" target="_blank" rel="noopener">Try it <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="glass card hud">
+        <div class="card-media"><img src="../assets/img/prompt-assistant.jpeg" alt="Prompt assistant illustration: a figure in a suit in a library" width="640" height="1120" loading="lazy"></div>
+        
+        <h3>Prompt assistant</h3>
+        <p>A public tool that helps you write prompts for AI tools.</p>
+        <div class="card-foot"><a class="btn btn-ghost" href="https://gemini.google.com/gem/1wf8nWe7D7Wu82WfVRrLkmqVdUDw7846k" target="_blank" rel="noopener">Try it <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="glass card hud">
+        <div class="card-media"><img src="../assets/img/hebrew-l2-app-screenshot.jpg" alt="Screenshot of the Moreh Derech app welcome screen" width="1000" height="451" loading="lazy"><span class="art-badge"><img src="../assets/img/hebrew-teaching-tool.webp" alt="Another screenshot of the Moreh Derech app" width="900" height="406" loading="lazy" decoding="async"></span></div>
+        <span class="status status--dev">In development</span>
+        <h3>Moreh Derech</h3>
+        <p>An app for teachers of Hebrew as a second language. Still in development.</p>
+        <div class="card-foot"><a class="btn btn-ghost" href="https://ai.studio/apps/693ec566-d2d5-4247-9278-adc477c1ee13?fullscreenApplet=true" target="_blank" rel="noopener">Try the experimental version <span class="arrow" aria-hidden="true">→</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section section--alt" aria-labelledby="videos-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="videos-title">Demo videos</h2><p>Two demo videos showing work with tools.</p></div>
+    <div class="grid grid-2">
+      <article class="glass card hud"><h3>NotebookLM</h3><p>A walkthrough of working with NotebookLM.</p><div class="card-foot"><a href="https://www.youtube.com/watch?v=BhWMgFiI_2s" target="_blank" rel="noopener">Watch</a></div></article>
+      <article class="glass card hud"><h3>Building presentations with Gemini</h3><p>A walkthrough of building a presentation with Gemini.</p><div class="card-foot"><a href="https://www.youtube.com/watch?v=lllVRWfywvM" target="_blank" rel="noopener">Watch</a></div></article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-connector" aria-hidden="true"><img src="../assets/img/section-connector.svg" alt="" width="640" height="48" loading="lazy" decoding="async"></div>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo" src="../assets/img/goblin-logo.jpg" alt="GoblinAI emblem" width="320" height="320" loading="lazy" decoding="async">
+      <div>
+        <p class="footer-name"><strong>GoblinAI</strong> · Idan Shavit</p>
+        <p>Oxford</p>
       </div>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" style="padding-bottom:20px;">
-      <div class="container" style="max-width:70ch;">
-        <span class="eyebrow">AI Tools &amp; Demos</span>
-        <h1>Try These Practical AI Tools</h1>
-        <p class="lead">Interactive demos showing real-world AI applications for education and everyday life.</p>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="grid">
-          <div class="card tool-card">
-            <div class="tool-shot"><img loading="lazy" src="../assets/tools/scam-spotter.png" alt="The Scam Spotter" /></div>
-            <h3>The Scam Spotter</h3>
-            <p>An AI-powered tool to help identify and avoid scams. Perfect for teaching digital safety and critical thinking.</p>
-            <ul>
-              <li>Learn to spot suspicious messages</li>
-              <li>Understand common scam tactics</li>
-              <li>Build digital safety awareness</li>
-            </ul>
-            <a class="btn btn-secondary" style="margin-top:14px;" href="https://chatgpt.com/g/g-68dd68fbf5b48191bb3161cffe6d9348-the-scam-spotter" target="_blank" rel="noopener">Try the tool &rarr;</a>
-          </div>
-
-          <div class="card tool-card">
-            <div class="tool-shot"><img loading="lazy" src="../assets/tools/coloring-page-creator.jpg" alt="Coloring Page Creator" /></div>
-            <h3>Coloring Page Creator</h3>
-            <p>Generate custom coloring pages with AI. Great for creative learning and engaging younger students.</p>
-            <ul>
-              <li>Create personalized learning materials</li>
-              <li>Engage students creatively</li>
-              <li>Explore AI-generated art</li>
-            </ul>
-            <a class="btn btn-secondary" style="margin-top:14px;" href="https://websim.com/@Kirgas/coloring-book-creator" target="_blank" rel="noopener">Try the tool &rarr;</a>
-          </div>
-
-          <div class="card tool-card">
-            <div class="tool-shot"><img loading="lazy" src="../assets/tools/prompt-assistant.jpeg" alt="Prompt Assistant" /></div>
-            <h3>Prompt Assistant</h3>
-            <p>Master the art of AI prompting. Learn how to communicate effectively with AI tools for better results.</p>
-            <ul>
-              <li>Craft effective AI prompts</li>
-              <li>Improve AI interaction skills</li>
-              <li>Maximize AI tool potential</li>
-            </ul>
-            <a class="btn btn-secondary" style="margin-top:14px;" href="https://gemini.google.com/gem/1wf8nWe7D7Wu82WfVRrLkmqVdUDw7846k" target="_blank" rel="noopener">Try the tool &rarr;</a>
-          </div>
-
-          <div class="card tool-card">
-            <div class="tool-shot"><img loading="lazy" src="../assets/tools/hebrew-l2-app-screenshot.jpg" alt="Moreh Derech — app for Hebrew-as-a-Second-Language teachers" /></div>
-            <h3>"Moreh Derech" — App for Hebrew L2 Teachers</h3>
-            <p>An app I'm currently developing to help teachers of Hebrew as a second language plan lessons and produce learning materials with Gemini. Built in Google AI Studio — a free, friendly tool for building a smart prototype without coding knowledge. Still in development, but already supports saving projects, building lesson plans, processing and vocalizing text, worksheets, word games, and assessments.</p>
-            <ul>
-              <li>Lesson plans and learning materials</li>
-              <li>Text processing and Hebrew vocalization</li>
-              <li>Worksheets and word games</li>
-            </ul>
-            <span class="tag">In Development</span>
-            <a class="btn btn-secondary" style="margin-top:14px; display:block;" href="https://ai.studio/apps/693ec566-d2d5-4247-9278-adc477c1ee13?fullscreenApplet=true" target="_blank" rel="noopener">Try the app &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <h2>Demo Videos</h2>
-          <p>Two short videos demonstrating practical use of AI tools.</p>
-        </div>
-        <div class="grid">
-          <div>
-            <div class="video-frame">
-              <iframe src="https://www.youtube.com/embed/BhWMgFiI_2s" title="NotebookLM demo" allowfullscreen loading="lazy"></iframe>
-            </div>
-            <p style="margin-top:12px; color:var(--muted); font-size:0.95rem;">NotebookLM demo session</p>
-          </div>
-          <div>
-            <div class="video-frame">
-              <iframe src="https://www.youtube.com/embed/lllVRWfywvM" title="Building presentations with Gemini" allowfullscreen loading="lazy"></iframe>
-            </div>
-            <p style="margin-top:12px; color:var(--muted); font-size:0.95rem;">Building presentations with Gemini</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h5>Idan Shavit — GoblinAI</h5>
-          <p style="color:var(--muted); font-size:0.9rem; max-width:40ch;">Practical AI for education, bringing confidence in the digital future to Oxford and beyond.</p>
-        </div>
-        <div>
-          <h5>Navigate</h5>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="case-studies.html">Case Studies</a></li>
-            <li><a href="tools.html">AI Tools</a></li>
-            <li><a href="articles.html">Articles</a></li>
-          </ul>
-        </div>
-        <div>
-          <h5>Contact</h5>
-          <ul>
-            <li><a href="mailto:kirgas@gmail.com">kirgas@gmail.com</a></li>
-            <li><a href="https://www.youtube.com/@idanshavit3679" target="_blank" rel="noopener">YouTube</a></li>
-            <li><a href="https://www.linkedin.com/in/idan-shavit-ai-for-all/" target="_blank" rel="noopener">LinkedIn</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">&copy; 2026 Idan Shavit. All rights reserved.</div>
-      <div class="goblin-tech-credit" dir="ltr"><span>Created and maintained by</span><img src="../assets/logos/goblin-logo-640.jpg" alt="" width="32" height="32" loading="lazy"><bdi dir="ltr">Goblin Tech</bdi></div>
-    </div>
-  </footer>
-
-  <script src="../js/main.js"></script>
+    <nav aria-label="Footer navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="tools.html">AI tools</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+    <p><a href="../tools.html" lang="he" hreflang="he">עברית</a></p>
+    <p class="footer-note"><a href="../assets/fonts/Heebo-OFL.txt">Font licence (Heebo, OFL)</a></p>
+  </div>
+</footer>
 </body>
 </html>
